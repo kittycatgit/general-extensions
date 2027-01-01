@@ -22,6 +22,7 @@ Paperback extensions for websites with unique, non-generic themes.
 - [MangaFire](https://mangafire.to)
 - [MangaFox](https://fanfox.net)
 - [Mangago](https://mangago.me)
+- [MangaK](https://mangak.io)
 - [MangaKatana](https://mangakatana.com)
 - [Mangapill](https://mangapill.com)
 - [MangaPlus](https://mangaplus.shueisha.co.jp)
